@@ -47,6 +47,14 @@
             <Button Content="Добавить Описание"
                     Command="{Binding DiscriptionCommand}"
                     Margin="0,0,10,0"/>
+
+            <Button Content="Обновить выбранный товар"
+                    Command="{Binding UpdateProductCommand}"
+                    Margin="0,0,10,0"/>
+
+            <Button Content="Удалить выбранный товар"
+                    Command="{Binding UpdateProductCommand}"
+                    Margin="0,0,10,0"/>
         </WrapPanel>
 
         <TextBlock Text="{Binding Info}"
